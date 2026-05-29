@@ -1,0 +1,5 @@
+
+(function() {
+    const data = {"transcripts":[{"name":"captions","cues":[{"start":160,"text":"As we wrap up, remember"},{"start":1921,"text":"a truly safe workplace"},{"start":3544,"text":"begins with respect and responsibility."},{"start":6286,"text":"The POSH Act isn’t just"},{"start":7874,"text":"about compliance;"},{"start":9184,"text":"it’s about creating trust."},{"start":10625,"text":"When we speak up,"},{"start":12064,"text":"support each other"},{"start":13413,"text":" and act with fairness, "},{"start":15200,"text":"we build a culture "},{"start":16193,"text":"where everyone feels safe,"},{"start":18112,"text":"valued, and confident "},{"start":19713,"text":" to do their best."}]}]};
+    window.globalLoadJsAsset('story_content/6DH1VkbetLX_transcripts.js', JSON.stringify(data));
+})();
